@@ -1,0 +1,23 @@
+{
+  "name": "metr-claude-code",
+  "owner": {
+    "name": "METR",
+    "email": "team@metr.org"
+  },
+  "metadata": {
+    "description": "Internal Claude Code extensions for METR employees",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "datadog-mcp",
+      "source": "datadog-mcp",
+      "description": "Datadog monitoring integration via MCP"
+    },
+    {
+      "name": "code-analysis",
+      "source": "code-analysis",
+      "description": "Code analysis tools: /analyze command with bug-finder, code-simplifier, and type-checker agents"
+    }
+  ]
+}

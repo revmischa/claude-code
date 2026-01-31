@@ -1,0 +1,9 @@
+{
+  "name": "code-analysis",
+  "description": "Code analysis tools: /analyze command with bug-finder, code-simplifier, and type-checker agents",
+  "version": "1.0.0",
+  "author": {
+    "name": "METR",
+    "email": "team@metr.org"
+  }
+}

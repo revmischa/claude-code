@@ -1,0 +1,15 @@
+{
+  "name": "datadog-mcp",
+  "description": "Datadog monitoring integration via MCP - query logs, metrics, monitors, SLOs, and service definitions",
+  "version": "1.0.0",
+  "author": {
+    "name": "METR",
+    "email": "team@metr.org"
+  },
+  "mcpServers": {
+    "datadog": {
+      "command": "uvx",
+      "args": ["--from", "${CLAUDE_PLUGIN_ROOT}", "datadog-mcp"]
+    }
+  }
+}
