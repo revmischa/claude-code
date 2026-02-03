@@ -1,0 +1,7 @@
+{
+  "name": "sjawhar-toolkit",
+  "version": "1.0.0",
+  "description": "Specialized agents and workflows from sjawhar's dotfiles - includes red-teaming, security review, performance analysis, UX design, and comprehensive PR review workflows",
+  "author": "sjawhar",
+  "license": "MIT"
+}
